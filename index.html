@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abhi Shoppy | Ecommerce</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+  <h2 class="logo">Abhi Shoppy</h2>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="blog.html">Blog</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="cart.html">🛒 Cart</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>#stayhome</h1>
+  <p>Save more with coupons & up to 70% off!</p>
+  <button onclick="window.location.href='shop.html'">Shop Now</button>
+</section>
+
+<section class="section">
+  <h2>Featured Products</h2>
+  <p>Explore our latest shirts & t-shirts collection</p>
+
+  <div class="products">
+
+    <div class="product">
+      <img src="images/p1.jpg">
+      <h4>Formal Shirt</h4>
+      <p>$78</p>
+      <button onclick="addToCart('Formal Shirt',78)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="images/p2.jpg">
+      <h4>Casual T-Shirt</h4>
+      <p>$65</p>
+      <button onclick="addToCart('Casual T-Shirt',65)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="images/p3.jpg">
+      <h4>Printed T-Shirt</h4>
+      <p>$90</p>
+      <button onclick="addToCart('Printed T-Shirt',90)">Add to Cart</button>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Abhi Ecommerce | Designed by Abhi 🚀</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
